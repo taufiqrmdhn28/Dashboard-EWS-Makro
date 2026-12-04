@@ -926,7 +926,7 @@ if main_menu == "📊 Makro Nasional (DFM)":
             if realisasi_bps_ctc is not None:
                 gap_realisasi = realisasi_bps_ctc - current_target
                 c2.metric("Realisasi BPS (c-t-c)", f"{realisasi_bps_ctc:.2f}%", delta=f"{gap_realisasi:.2f}%")
-                c2.caption("Capaian Triwulan II-2026")
+                c2.caption("Capaian Triwulan III-2026")
             else:
                 c2.metric("Realisasi BPS (c-t-c)", "Belum Rilis", delta="-", delta_color="off")
                 
